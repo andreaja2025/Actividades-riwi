@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 9 - Tarjeta de perfil en vivo</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+
+  <h1>Tarjeta de perfil en vivo</h1>
+
+  <!-- Formulario sencillo con los tres campos pedidos -->
+  <form id="formPerfil">
+    <div class="campo">
+      <label for="inputNombre">Nombre:</label>
+      <input type="text" id="inputNombre" placeholder="Escribe tu nombre">
+    </div>
+
+    <div class="campo">
+      <label for="inputProfesion">Profesión:</label>
+      <input type="text" id="inputProfesion" placeholder="Escribe tu profesión">
+    </div>
+
+    <div class="campo">
+      <label for="inputFoto">URL de una foto:</label>
+      <input type="url" id="inputFoto" placeholder="https://ejemplo.com/foto.jpg">
+    </div>
+  </form>
+
+  <!-- Tarjeta con datos iniciales de ejemplo -->
+  <div id="tarjetaPerfil">
+    <img id="fotoPerfil" src="https://via.placeholder.com/120" alt="Foto de perfil">
+    <h2 id="nombreTarjeta">Tu nombre</h2>
+    <p id="profesionTarjeta">Tu profesión</p>
+  </div>
+
+  <script src="JS/app.js"></script>
+</body>
+</html>

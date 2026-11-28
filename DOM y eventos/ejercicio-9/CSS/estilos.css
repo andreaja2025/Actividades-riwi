@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+.campo {
+  margin-bottom: 12px;
+}
+
+label {
+  display: inline-block;
+  width: 130px;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px 10px;
+  font-size: 15px;
+  width: 280px;
+}
+
+#tarjetaPerfil {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 320px;
+  text-align: center;
+  background-color: white;
+}
+
+#fotoPerfil {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+}
+
+#nombreTarjeta {
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+#profesionTarjeta {
+  margin: 0;
+  color: #555;
+}
