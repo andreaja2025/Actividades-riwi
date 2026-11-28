@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 14 - Calculadora de presupuesto</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+
+  <h1>Calculadora de presupuesto</h1>
+
+  <!-- Presupuesto inicial -->
+  <div class="bloque">
+    <label for="inputPresupuesto">Presupuesto inicial:</label>
+    <input type="number" id="inputPresupuesto" placeholder="Ej: 50000" min="0" step="any">
+  </div>
+
+  <!-- Formulario sencillo para agregar un gasto -->
+  <div class="bloque">
+    <label for="inputNombreGasto">Nombre del gasto:</label>
+    <input type="text" id="inputNombreGasto" placeholder="Ej: Transporte">
+
+    <label for="inputValorGasto">Valor del gasto:</label>
+    <input type="number" id="inputValorGasto" placeholder="Ej: 5000" min="0" step="any">
+
+    <button id="btnAgregarGasto">Agregar gasto</button>
+  </div>
+
+  <!-- Aviso dentro de la pagina si falta algun dato -->
+  <p id="aviso"></p>
+
+  <!-- Resumen del presupuesto -->
+  <div id="resumen">
+    <h2>Resumen</h2>
+    <p>Presupuesto inicial: <span id="textoPresupuesto">0</span></p>
+    <p>Total gastado: <span id="textoGastado">0</span></p>
+    <p>Dinero restante: <span id="textoRestante">0</span></p>
+    <p id="alertaPresupuesto"></p>
+  </div>
+
+  <!-- Lista de gastos registrados -->
+  <div id="seccionGastos">
+    <h2>Gastos</h2>
+    <ul id="listaGastos"></ul>
+  </div>
+
+  <script src="JS/app.js"></script>
+</body>
+</html>

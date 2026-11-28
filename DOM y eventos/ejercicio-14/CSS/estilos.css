@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+.bloque {
+  margin-bottom: 16px;
+}
+
+label {
+  margin-right: 6px;
+  font-weight: bold;
+}
+
+input {
+  padding: 7px 10px;
+  font-size: 15px;
+  margin-right: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#aviso {
+  color: red;
+  font-size: 14px;
+  min-height: 18px;
+}
+
+#resumen {
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px solid #ccc;
+  max-width: 360px;
+}
+
+#alertaPresupuesto {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.negativo {
+  color: red;
+  font-weight: bold;
+}
+
+#seccionGastos {
+  margin-top: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+  font-size: 16px;
+}
