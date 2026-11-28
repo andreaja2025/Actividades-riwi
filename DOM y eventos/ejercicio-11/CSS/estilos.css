@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+.campo {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px 10px;
+  font-size: 15px;
+  width: 280px;
+}
+
+button {
+  padding: 9px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.error {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: red;
+}
+
+.exito {
+  margin-top: 18px;
+  font-size: 17px;
+  font-weight: bold;
+  color: green;
+}
