@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#mensajeSecreto {
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  font-size: 18px;
+}
