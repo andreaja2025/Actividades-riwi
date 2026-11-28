@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+#tituloImagen {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+#visorPrincipal {
+  margin-bottom: 18px;
+}
+
+#imagenPrincipal {
+  width: 480px;
+  max-width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+
+#galeriaMiniaturas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.miniatura {
+  width: 110px;
+  height: 75px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  opacity: 0.75;
+}
+
+/* Estilo basico para marcar la miniatura activa */
+.miniatura.activa {
+  border-color: blue;
+  opacity: 1;
+}
