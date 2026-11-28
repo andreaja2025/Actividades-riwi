@@ -1,16 +1,22 @@
-// 1. Traigo el boton y el parrafo desde el HTML
-const btnAlternar = document.getElementById("btnAlternar");
-const mensajeSecreto = document.getElementById("mensajeSecreto");
+// 1. Traigo el select y la tarjeta desde el HTML
+const selectorColor = document.getElementById("selectorColor");
+const tarjeta = document.getElementById("tarjeta");
 
-// 2. Escucho cuando hacen clic en el boton
-btnAlternar.addEventListener("click", function () {
-  // Si el mensaje esta oculto (display none), lo vuelvo a mostrar
-  if (mensajeSecreto.style.display === "none") {
-    mensajeSecreto.style.display = "block";
-    btnAlternar.textContent = "Ocultar";
+// 2. Escucho cuando el usuario cambia la opcion elegida en el select
+selectorColor.addEventListener("change", function () {
+  // Leo el valor seleccionado
+  const opcion = selectorColor.value;
+
+  // Cambio el color de fondo de la tarjeta segun la opcion elegida
+  if (opcion === "azul") {
+    tarjeta.style.backgroundColor = "blue";
+  } else if (opcion === "verde") {
+    tarjeta.style.backgroundColor = "green";
+  } else if (opcion === "amarillo") {
+    tarjeta.style.backgroundColor = "yellow";
+  } else if (opcion === "rosa") {
+    tarjeta.style.backgroundColor = "pink";
   } else {
-    // Si esta visible, lo escondo y cambio el texto del boton
-    mensajeSecreto.style.display = "none";
-    btnAlternar.textContent = "Mostrar";
+    tarjeta.style.backgroundColor = "white";
   }
 });

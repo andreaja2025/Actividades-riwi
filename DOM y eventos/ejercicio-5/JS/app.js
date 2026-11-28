@@ -1,24 +1,21 @@
-// 1. Traigo el input, el boton y la lista desde el HTML
-const campoElemento = document.getElementById("campoElemento");
-const btnAgregar = document.getElementById("btnAgregar");
-const listaElementos = document.getElementById("listaElementos");
+// 1. Traigo el input y el area de resultado desde el HTML
+const inputTarea = document.getElementById("inputTarea");
+const resultadoTarea = document.getElementById("resultadoTarea");
 
-// 2. Escucho cuando hacen clic en el boton "Agregar"
-btnAgregar.addEventListener("click", function () {
-  // Tomo lo que escribio el usuario y quito espacios sobrantes al inicio o final
-  const texto = campoElemento.value.trim();
+// 2. Escucho cuando el usuario presiona una tecla dentro del input
+inputTarea.addEventListener("keydown", function (evento) {
+  // Solo actuo si la tecla presionada es Enter
+  if (evento.key === "Enter") {
+    const tarea = inputTarea.value.trim();
 
-  // Solo agrego si escribio algo real
-  if (texto !== "") {
-    // Creo un nuevo elemento de lista (li)
-    const nuevoItem = document.createElement("li");
-    nuevoItem.textContent = texto;
+    // Si escribio algo, muestro el mensaje y limpio el input
+    if (tarea !== "") {
+      const parrafo = document.createElement("p");
+      parrafo.textContent = "Nueva tarea: " + tarea;
+      resultadoTarea.appendChild(parrafo);
 
-    // Agrego el nuevo li dentro de la lista ul
-    listaElementos.appendChild(nuevoItem);
-
-    // Limpio el input para poder escribir otro elemento
-    campoElemento.value = "";
-    campoElemento.focus();
+      // Dejo el input vacio para escribir otra tarea
+      inputTarea.value = "";
+    }
   }
 });

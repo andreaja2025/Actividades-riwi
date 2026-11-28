@@ -2,18 +2,28 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Ejercicio 4 - Mostrar y ocultar</title>
+  <title>Ejercicio 4 - Cambiador de color</title>
   <link rel="stylesheet" href="CSS/estilos.css">
 </head>
 <body>
 
-  <h1>Mostrar y ocultar texto</h1>
+  <h1>Cambiador de color</h1>
 
-  <!-- Boton para esconder o mostrar el mensaje -->
-  <button id="btnAlternar">Ocultar</button>
+  <!-- Selector con las cuatro opciones exactas -->
+  <label for="selectorColor">Elige un color:</label>
+  <select id="selectorColor">
+    <option value="">-- Selecciona --</option>
+    <option value="azul">Azul</option>
+    <option value="verde">Verde</option>
+    <option value="amarillo">Amarillo</option>
+    <option value="rosa">Rosa</option>
+  </select>
 
-  <!-- Mensaje que vamos a mostrar u ocultar -->
-  <p id="mensajeSecreto">Este es un mensaje que puedo esconder o mostrar con un clic.</p>
+  <!-- Tarjeta con titulo y texto -->
+  <div id="tarjeta">
+    <h2>Titulo de la tarjeta</h2>
+    <p>Este texto debe mantenerse igual mientras cambia el color de fondo de la tarjeta.</p>
+  </div>
 
   <script src="JS/app.js"></script>
 </body>
