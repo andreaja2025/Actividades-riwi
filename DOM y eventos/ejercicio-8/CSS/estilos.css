@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+input {
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+#aviso {
+  margin-top: 10px;
+  font-size: 15px;
+  color: red;
+}
+
+ul {
+  margin-top: 16px;
+  font-size: 18px;
+}
+
+li {
+  margin-bottom: 6px;
+}
