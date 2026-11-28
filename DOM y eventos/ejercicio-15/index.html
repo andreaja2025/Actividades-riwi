@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 15 - Gestor de tareas con estado</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+
+  <h1>Gestor de tareas con estado</h1>
+
+  <!-- Formulario para agregar una nueva tarea -->
+  <div class="controles-tarea">
+    <input type="text" id="inputTarea" placeholder="Escribe una tarea">
+
+    <select id="selectPrioridad">
+      <option value="baja">Baja</option>
+      <option value="media">Media</option>
+      <option value="alta">Alta</option>
+    </select>
+
+    <button id="btnAgregar">Agregar tarea</button>
+  </div>
+
+  <!-- Aviso si el campo de texto esta vacio -->
+  <p id="aviso"></p>
+
+  <!-- Contador de pendientes y filtros (reto extra) -->
+  <div class="barra-estado">
+    <p>Tareas pendientes: <span id="contadorPendientes">0</span></p>
+
+    <div class="filtros">
+      <button id="filtroTodas" class="filtro-activo">Todas</button>
+      <button id="filtroPendientes">Solo pendientes</button>
+      <button id="filtroCompletadas">Solo completadas</button>
+    </div>
+  </div>
+
+  <!-- Mensaje al pasar el mouse sobre una tarea (reto extra) -->
+  <p id="mensajeHover" class="mensaje-hover">Pasa el mouse sobre una tarea para ver su detalle.</p>
+
+  <!-- Lista de tareas -->
+  <ul id="listaTareas"></ul>
+
+  <script src="JS/app.js"></script>
+</body>
+</html>

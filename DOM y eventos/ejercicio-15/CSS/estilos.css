@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+.controles-tarea {
+  margin-bottom: 12px;
+}
+
+input,
+select,
+button {
+  padding: 8px 12px;
+  font-size: 15px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+#aviso {
+  color: red;
+  font-size: 14px;
+  min-height: 18px;
+}
+
+.barra-estado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 640px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filtro-activo {
+  font-weight: bold;
+  border: 2px solid #222;
+}
+
+.mensaje-hover {
+  font-size: 14px;
+  color: #444;
+  min-height: 20px;
+  margin-top: 10px;
+}
+
+#listaTareas {
+  list-style: none;
+  padding: 0;
+  max-width: 640px;
+  margin-top: 16px;
+}
+
+.tarea-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 8px;
+}
+
+.tarea-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.prioridad {
+  font-size: 13px;
+  padding: 2px 8px;
+  border: 1px solid #999;
+}
+
+.tarea-completada .tarea-nombre {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.tarea-completada {
+  background-color: #f4f4f4;
+}
